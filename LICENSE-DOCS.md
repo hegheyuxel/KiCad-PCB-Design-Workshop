@@ -1,7 +1,7 @@
 # Documentation License
 
-The course notes and written material in this repository (the `docs/` and
-`templates/` folders and the README files) are licensed under the
+The course notes and written material in this repository (the `Docs/`
+folder and the README files) are licensed under the
 **Creative Commons Attribution 4.0 International License (CC BY 4.0)**.
 
 You are free to share and adapt this material for any purpose, as long as you
@@ -14,8 +14,8 @@ Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
 
 | Content | License |
 |---------|---------|
-| KiCad projects (`starter-project/`, `examples/`, `projects/`, `homework-reference/`) | MIT (see `LICENSE`) |
-| Course notes, templates and README files | CC BY 4.0 (this file) |
+| KiCad projects (`example/`, `homework/`, `projects/`) | MIT (see `LICENSE`) |
+| Course notes (`Docs/`) and README files | CC BY 4.0 (this file) |
 
 ## Third-party content
 
