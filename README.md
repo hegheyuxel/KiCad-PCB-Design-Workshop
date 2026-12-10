@@ -4,7 +4,7 @@ A hands-on PCB design workshop I prepared and taught for my university robotics 
 
 > The course material is written in **Turkish**. This README gives an English overview.
 
-![KiCad](https://img.shields.io/badge/KiCad-9-314CB0?logo=kicad&logoColor=white)
+![KiCad](https://img.shields.io/badge/KiCad-10-314CB0?logo=kicad&logoColor=white)
 ![ESP32-C6](https://img.shields.io/badge/ESP32--C6-RISC--V-E7352C?logo=espressif&logoColor=white)
 ![Language](https://img.shields.io/badge/material-Turkish-lightgrey)
 
